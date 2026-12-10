@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+server/.env
+!.env.example
+
+dist/
+build/
+client/dist/
+server/coverage/
+logs/
+*.log
+tmp/
+temp/
+*.tmp
