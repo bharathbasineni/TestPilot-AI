@@ -125,6 +125,11 @@ TestPilot-AI/
 ├── .gitignore
 ├── README.md
 ├── docs/
+│   ├── CODEZERO-ACTIVITY-REPORT.md
+│   ├── codezero-activity-01-code-review.md
+│   ├── codezero-activity-02-test-coverage-review.md
+│   ├── codezero-activity-03-frontend-backend-integration-review.md
+│   ├── codezero-activity-04-quality-verification.md
 │   └── screenshots/
 │       ├── bug-report-details.png
 │       ├── bug-reports.png
@@ -369,3 +374,13 @@ The following features are **not yet implemented** and represent planned enhance
 - **Authentication & Role-Based Access Control (RBAC):** User accounts, JWT/session authentication, and role permissions (Admin, QA Lead, Tester, Developer).
 - **Pagination & Server-Side Filtering:** Cursor or page-based pagination and query-level filtering on large datasets.
 - **CI/CD Webhook Integration:** Ingest automated test results directly from GitHub Actions or CI pipelines.
+
+---
+
+## Documentation & CodeZero Reports
+
+- [Comprehensive Technical & CodeZero Activity Report](docs/CODEZERO-ACTIVITY-REPORT.md)
+- [Activity 01 – Code Review](docs/codezero-activity-01-code-review.md)
+- [Activity 02 – Test Coverage Review](docs/codezero-activity-02-test-coverage-review.md)
+- [Activity 03 – Frontend-Backend Integration Review](docs/codezero-activity-03-frontend-backend-integration-review.md)
+- [Activity 04 – Automated Quality Verification](docs/codezero-activity-04-quality-verification.md)
