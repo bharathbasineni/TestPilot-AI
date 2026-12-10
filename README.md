@@ -72,12 +72,67 @@ flowchart LR
 
 ---
 
+## Application Workflow
+
+TestPilot AI supports an end-to-end QA and defect management workflow:
+
+```mermaid
+flowchart LR
+    A["1. Create Project\n(/projects)"] --> B["2. Author Test Cases\n(/test-cases)"]
+    B --> C["3. Execute Test Case\n(Passed / Failed / Blocked)"]
+    C -->|"Failed or Blocked"| D["4. Report & Triage Bug\n(Open -> In Progress -> Resolved -> Closed)"]
+    C -->|"Passed / All Runs"| E["5. Audit Execution Reports\n(/reports & CSV Export)"]
+    D --> F["6. Monitor Quality Dashboard\n(Pass Rate & Open Bugs)"]
+    E --> F
+```
+
+1. **Create & Manage Projects:** Define a project with a unique key (e.g., `TPD`), owner/squad, description, and status (`Active`, `On Hold`, `Completed`).
+2. **Author Test Cases:** Add test cases under a project with priority (`Critical`, `High`, `Medium`, `Low`), description, and expected result.
+3. **Execute Test Cases:** Run a test case and record `Passed`, `Failed`, or `Blocked` along with environment (e.g., `Staging`), executor, and notes. The test case's `lastStatus` updates automatically.
+4. **Report & Track Bugs:** Log defects linked to a project and optionally to a specific test case, including reproduction steps and severity, then transition status through `Open`, `In Progress`, `Resolved`, and `Closed`.
+5. **Audit Reports & Export CSV:** Filter execution history by project, result, or search query and export reports to `.csv`.
+6. **Monitor Quality Overview:** Track live project counts, pass-rate percentage, recent test executions, and open bugs from the Dashboard.
+
+---
+
+## Screenshots
+
+### Quality Overview Dashboard
+![Quality Overview Dashboard](docs/screenshots/dashboard.png)
+
+### Projects & Edit Project Modal
+![Projects Page](docs/screenshots/projects.png)
+
+![Edit Project Modal](docs/screenshots/edit-project-modal.png)
+
+### Execute Test Case
+![Execute Test Case Modal](docs/screenshots/execute-test-case.png)
+
+### Bug Reports & Bug Details
+![Bug Reports Page](docs/screenshots/bug-reports.png)
+
+![Bug Report Details Modal](docs/screenshots/bug-report-details.png)
+
+### Test Execution Reports & CSV Export
+![Test Execution Reports](docs/screenshots/execution-reports.png)
+
+---
+
 ## 5. Project Structure
 
 ```text
 TestPilot-AI/
 ├── .gitignore
 ├── README.md
+├── docs/
+│   └── screenshots/
+│       ├── bug-report-details.png
+│       ├── bug-reports.png
+│       ├── dashboard.png
+│       ├── edit-project-modal.png
+│       ├── execute-test-case.png
+│       ├── execution-reports.png
+│       └── projects.png
 ├── client/
 │   ├── .gitignore
 │   ├── .oxlintrc.json
